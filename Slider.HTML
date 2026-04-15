@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slider in HTML</title>
+</head>
+<body>
+    <section>
+        <img class="Element" src="Screenshot 2026-04-15 161105.png" alt="Water Glass" style="height: 200px;">
+        <img class="Element" src="Screenshot 2026-04-15 161130.png" alt="" style="height: 200px;">
+    </section>
+    <script>
+        // Automatic Slidshow - change image every 3 seconds
+        var myIndex = 0
+        carousel();
+        function carousel() {
+            var i;
+            var x = document.getElementsByClassName("Element")
+            for (i = 0; i < x.length; i++ ) {
+            x[i].style.display = "none"
+            }
+            myIndex++;
+            if(myIndex > x.length) {myIndex= 1}
+            x[myIndex-1].style.display = "block"
+            setTimeout (carousel, 3000);
+        }
+    </script>
+</body>
+</html>
